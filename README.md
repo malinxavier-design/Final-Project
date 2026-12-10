@@ -1,4 +1,3 @@
-# Final-Project
 # Final-Project: Macro-Demographic & Economic Analysis of the Top 5 Most Populous Countries
 
 ## Overview & Purpose
@@ -6,10 +5,8 @@ This final project examines macroeconomic and demographic indicators across the 
 
 ## Repository Contents
 - `README.md` — Project overview, purpose, and description of files in this repository.
-- `five_countries_analysis.ipynb` — Jupyter Notebook containing Markdown documentation, 4+ core research questions, Python data cleaning and analysis, statistical/regression results, and visualizations.
-- `five_countries_data.csv` — Dataset file(s) used for exploratory analysis, correlation, and modeling.
-- `project_summary.md` (or `.pdf`) — One-page project summary covering tools used, questions asked, insights discovered, client recommendations, and future work.
-- `presentation_slides.pptx` (or `.pdf`) — Final project presentation slides.
+- `Global Five_ Demographic & Economic Insights...` — Final project presentation slides comparing demographic scale and economic output across the top five most populous countries.
+- `top5_populous_countries_analysis_milestone4.z...` — Archive containing the project Jupyter Notebook, dataset file(s), and project summary/analysis files.
 
 ## Tools & Libraries Used
 - **Environment:** Jupyter Notebook, GitHub
