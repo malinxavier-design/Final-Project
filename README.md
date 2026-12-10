@@ -11,7 +11,7 @@ This final project examines macroeconomic and demographic indicators across the 
 ## Tools & Libraries Used
 - **Environment:** Jupyter Notebook, GitHub
 - **Python Packages:** `pandas`, `matplotlib`, `seaborn` (along with data collection/cleaning utilities used in the notebook)
-
+-  **AI:** Gemini
 ## Summary of Findings & Next Steps
 - **Population vs. Economic Output:** High population totals alone do not guarantee higher total GDP or GDP per capita across the five countries.
 - **Urbanization & Income:** Higher urbanization rates align closely with higher GDP per capita.
