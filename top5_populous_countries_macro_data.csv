@@ -1,0 +1,6 @@
+Country,Population,Nominal_GDP_USD_Billions,Urbanization_Pct,Median_Age_Years,Pop_Growth_Rate_Pct,Land_Area_SqKm,Pop_Density_Per_SqKm,Working_Age_Pop_Pct,Net_Migration_Rate_Per_1000
+India,1450935791,3937.01,36.4,28.4,0.89,2973190,488.0,68.0,-0.34
+China,1419321278,18532.63,65.2,39.6,-0.23,9388211,151.2,69.0,-0.22
+United States,345426571,28781.08,83.3,38.5,0.53,9147420,37.8,64.9,3.72
+Indonesia,283487931,1475.69,58.6,30.1,0.82,1877519,151.0,68.8,-0.14
+Pakistan,251269164,374.6,38.0,20.6,1.52,770880,325.9,60.4,-1.35
